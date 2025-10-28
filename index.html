@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebEmprende - Desarrollo Web Underground</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="hero-bg">
+<header class="header">
+    <nav class="nav">
+        <div class="nav-brand">
+            <span class="gradient-text">WebEmprende</span>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="precios.html" class="nav-link">Precios</a>
+            <a href="proyectos.html" class="nav-link">Proyectos</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <!-- Loader -->
+<div id="loader" class="loader">
+    <div class="loader-content">
+        <div class="loader-logo">
+            <i class="fas fa-code"></i>
+        </div>
+        <div class="loader-text">
+            <span class="gradient-text">WebEmprende</span>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+</div>
+
+    <section class="hero">
+        <h1 class="hero-title">Crea Tu Presencia Digital <span class="gradient-text">Underground</span></h1>
+        <p class="hero-subtitle">Diseños alternativos, modernos y directos a WhatsApp. Emprende sin límites con un toque único.</p>
+        <div class="hero-buttons">
+            <a href="precios.html" class="btn btn-primary">
+                <i class="fas fa-code"></i> Ver Planes
+            </a>
+            <button onclick="openWhatsAppDirect()" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Contactar Directo
+            </button>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Rápido y Eficiente</h3>
+                    <p>Entregamos tu web en tiempo récord sin comprometer calidad</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Totalmente Responsive</h3>
+                    <p>Perfecto en todos los dispositivos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Integrado</h3>
+                    <p>Conecta directamente con tus clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>¿Listo para Comenzar?</h2>
+        <p>Transforma tu emprendimiento con una web profesional</p>
+        <a href="contacto.html" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Comenzar Ahora
+        </a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="precios.html">Precios</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="copyright">© 2024 WebEmprende - Desarrollo Web Underground</p>
+        </div>
+    </footer>
+
+    <div id="whatsappModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Contactar por WhatsApp</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="whatsappForm">
+                <div class="form-group">
+                    <label for="name">Tu Nombre</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tu Mensaje</label>
+                    <textarea id="message" name="message" required placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Enviar Mensaje
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

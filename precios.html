@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios - WebEmprende</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="hero-bg">
+<header class="header">
+    <nav class="nav">
+        <div class="nav-brand">
+            <span class="gradient-text">WebEmprende</span>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="precios.html" class="nav-link">Precios</a>
+            <a href="proyectos.html" class="nav-link">Proyectos</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <section class="page-header">
+        <h1>Planes y <span class="gradient-text">Precios</span></h1>
+        <p>Elige el plan que mejor se adapte a las necesidades de tu emprendimiento</p>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Plan Básico</h3>
+                    <div class="price">$100 <span>/ único</span></div>
+                    <p class="price-description">Ideal para emprendedores que comienzan</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Página web de una sección</li>
+                        <li><i class="fas fa-check"></i> Diseño responsive</li>
+                        <li><i class="fas fa-check"></i> Integración con WhatsApp</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Optimización SEO</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Formulario de contacto</li>
+                    </ul>
+                    <button class="btn btn-primary select-plan" data-plan="Básico" data-price="100">
+                        Seleccionar Plan
+                    </button>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">MÁS POPULAR</div>
+                    <h3>Plan Premium</h3>
+                    <div class="price">$300 <span>/ único</span></div>
+                    <p class="price-description">Perfecto para emprendimientos en crecimiento</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Página web multipágina</li>
+                        <li><i class="fas fa-check"></i> Diseño personalizado</li>
+                        <li><i class="fas fa-check"></i> Integración con WhatsApp</li>
+                        <li><i class="fas fa-check"></i> Optimización SEO básica</li>
+                        <li><i class="fas fa-check"></i> Formulario de contacto</li>
+                    </ul>
+                    <button class="btn btn-primary select-plan" data-plan="Premium" data-price="300">
+                        Seleccionar Plan
+                    </button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Plan Elite</h3>
+                    <div class="price">$500 <span>/ único</span></div>
+                    <p class="price-description">Solución completa para máximo impacto</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Página web avanzada</li>
+                        <li><i class="fas fa-check"></i> Diseño premium personalizado</li>
+                        <li><i class="fas fa-check"></i> Integración con WhatsApp</li>
+                        <li><i class="fas fa-check"></i> SEO avanzado</li>
+                        <li><i class="fas fa-check"></i> Mantenimiento por 3 meses</li>
+                    </ul>
+                    <button class="btn btn-primary select-plan" data-plan="Elite" data-price="500">
+                        Seleccionar Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>¿Qué incluye el precio?</h3>
+                    <p>El precio incluye diseño, desarrollo, hosting por 1 año y dominio .com por 1 año.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Cuánto tiempo toma el desarrollo?</h3>
+                    <p>Entre 1-3 semanas dependiendo de la complejidad del proyecto.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Ofrecen mantenimiento?</h3>
+                    <p>Sí, ofrecemos planes de mantenimiento mensual después del primer año.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="precios.html">Precios</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <p class="copyright">© 2024 WebEmprende - Desarrollo Web Underground</p>
+        </div>
+    </footer>
+
+    <div id="whatsappModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Personalizar Solicitud - Plan <span id="planName" class="gradient-text"></span></h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="whatsappForm">
+                <input type="hidden" id="selectedPlan" name="plan">
+                <input type="hidden" id="selectedPrice" name="price">
+                
+                <div class="form-group">
+                    <label for="name">Tu Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Ej: María González">
+                </div>
+                
+                <div class="form-group">
+                    <label for="business">Tipo de Negocio</label>
+                    <input type="text" id="business" name="business" required placeholder="Ej: Tienda de ropa">
+                </div>
+                
+                <div class="form-group">
+                    <label for="websiteType">¿Qué tipo de página web necesitas?</label>
+                    <select id="websiteType" name="websiteType" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Landing Page">Landing Page</option>
+                        <option value="Sitio Corporativo">Sitio Corporativo</option>
+                        <option value="Tienda Online">Tienda Online</option>
+                        <option value="Blog">Blog</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Describe tu proyecto</label>
+                    <textarea id="description" name="description" required placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="timeline">¿Cuándo necesitas tu página web?</label>
+                    <select id="timeline" name="timeline" required>
+                        <option value="">Selecciona timeline</option>
+                        <option value="Urgente">Urgente (1-2 semanas)</option>
+                        <option value="Próximo mes">Próximo mes</option>
+                        <option value="2-3 meses">En 2-3 meses</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
